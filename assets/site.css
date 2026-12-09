@@ -158,3 +158,6 @@ figcaption{margin-top:12px;font-size:13px;color:var(--label)}
 .contact .inner{padding-top:56px;padding-bottom:56px}
 .contact p{margin:16px 0 24px}
 .logos{margin:24px 0 0}
+/* 9 Dec: contact text 25% smaller */
+.contact h2{font-size:clamp(14px,1.35vw,18px)}
+.contact .email{font-size:clamp(13px,1.125vw,15px)}
