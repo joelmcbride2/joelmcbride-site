@@ -163,3 +163,4 @@ figcaption{margin-top:12px;font-size:13px;color:var(--label)}
 .contact .email{font-size:clamp(13px,1.125vw,15px)}
 /* contact text matches body text */
 .contact h2,.contact .email{font-size:18px;line-height:1.6}
+.contact h2,.contact .email{font-size:16px}
