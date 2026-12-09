@@ -138,3 +138,23 @@ figcaption{margin-top:12px;font-size:13px;color:var(--label)}
 .single{max-width:760px}
 @media (prefers-reduced-motion:reduce){.gallery img{transition:none}}
 .year ul.trips{display:block;font-size:17px}
+/* 9 Dec changes: smaller titles, full-width text, smaller contact line, colour logos */
+.hero h1{font-size:clamp(22px,2.2vw,31px);line-height:1.25;margin-top:0}
+.big.small{font-size:clamp(18px,1.7vw,23px);line-height:1.35;max-width:none}
+.prose p,.lede,.prose p.lede{max-width:none}
+.contact h2{font-size:clamp(18px,1.8vw,24px);line-height:1.35;max-width:none}
+.logo{background:#fff;height:96px}
+.logo img{max-height:60px;max-width:100%;object-fit:contain;filter:none;opacity:1}
+.wide a{display:block}
+/* 9 Dec round 2 */
+.hero h1{font-size:clamp(36px,4.4vw,62px);line-height:1.06;margin-top:0}
+.big.small{font-size:clamp(27px,2.55vw,35px);line-height:1.2}
+.logo{background:none;border:0;height:96px;padding:8px}
+.callout p{max-width:none}
+.prose + .section{padding-top:80px}
+.page-head h1:last-child{margin-bottom:0}
+/* 9 Dec round 3 */
+.logos{margin:24px 0 108px}
+.contact .inner{padding-top:56px;padding-bottom:56px}
+.contact p{margin:16px 0 24px}
+.logos{margin:24px 0 0}
