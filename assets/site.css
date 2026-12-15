@@ -168,3 +168,8 @@ figcaption{margin-top:12px;font-size:13px;color:var(--label)}
 .credits{font-size:16px;line-height:1.6;color:var(--muted);letter-spacing:0}
 .prose p a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
 .prose p a:hover{color:var(--accent)}
+/* pages without a big title line: photo sits right under the label */
+.page-head:has(h1:last-child){padding-bottom:24px}
+/* hero photos a bit bigger */
+.wide img{aspect-ratio:2/1}
+@media (max-width:640px){.wide img{aspect-ratio:4/3}}
